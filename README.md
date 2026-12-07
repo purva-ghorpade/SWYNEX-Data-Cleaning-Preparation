@@ -15,7 +15,11 @@ Tools & Technologies
 
 Dataset
 
-Netflix Movies and TV Shows dataset ("netflix_titles.csv").
+Netflix Movies and TV Shows dataset ("netflix_titles.csv").Dataset Source
+
+Original dataset: "Netflix Movies and TV Shows – Kaggle" (https://www.kaggle.com/datasets/shivamb/netflix-shows)
+
+The dataset was used for data cleaning and preparation as part of my SWYNEX internship task.
 
 Data Cleaning Steps
 
